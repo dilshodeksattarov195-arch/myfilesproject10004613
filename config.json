@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggerserify",
+        "uuid": 15075284,
+        "checksum": "p6prfe"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
